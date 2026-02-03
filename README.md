@@ -17,7 +17,7 @@ and response validation on REST APIs.
 
 ## Project Structure
 tests/
-  example.spec.ts   # API CRUD automation tests
+  api-crud.spec.ts   # Covers GET, POST, PUT, DELETE API tests with authentication
 
 ## How to Run
 1. Install dependencies
